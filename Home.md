@@ -5,3 +5,5 @@ Welcome to the wiki of the project in CS 389 Spring 2015!!!
 [Idea proposal ](http://mobilesenegal.org/gsd2014/gsd2014ideaproposal.doc)
 
 [Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate.docx)
+
+http://youtu.be/j7mAvdM-ph0 
