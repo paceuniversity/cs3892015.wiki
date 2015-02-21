@@ -13,11 +13,11 @@
 * [2012](http://atlantis.seidenberg.pace.edu/wiki/gsd2012) (Video of [Recycletron](http://youtu.be/j7mAvdM-ph0))
 * [2011](http://atlantis.seidenberg.pace.edu/wiki/gsd2011)
 
-### 2015 Calendar
+## 2015 Calendar
 
 TBD
 
-### 2015 projects
+## 2015 projects
 
 TBD
 
