@@ -10,8 +10,7 @@
 ## Projects of previous years
 
 * [2014](https://github.com/paceuniversity/gsd2014/wiki)
-* [2012](http://atlantis.seidenberg.pace.edu/wiki/gsd2012)
-  * Video of [Recycletron](http://youtu.be/j7mAvdM-ph0)
+* [2012](http://atlantis.seidenberg.pace.edu/wiki/gsd2012) (Video of [Recycletron](http://youtu.be/j7mAvdM-ph0))
 * [2011](http://atlantis.seidenberg.pace.edu/wiki/gsd2011)
 
 ### 2015 Calendar
@@ -22,7 +21,13 @@ TBD
 
 TBD
 
-## Documents & templates
+## Documents
+
+* Process
+  * [XP Game](http://www.agilebelgium.be/xpgame/)
+  * [Scrum Primer](http://www.scrumprimer.org/)
+
+## Templates
 
 [Roles and process](http://mobilesenegal.org/gsd2014/teamscrumagile1.docx)
 
