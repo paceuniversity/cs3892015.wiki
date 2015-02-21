@@ -19,6 +19,8 @@ TBD
 
 ## 2015 projects
 
+(Was posted in BlackBoard)
+
 * [Team1](https://github.com/paceuniversity/cs3892015team1/wiki)
 * [Team2](https://github.com/paceuniversity/cs3892015team2/wiki)
 * [Team3](https://github.com/paceuniversity/cs3892015team3/wiki)
