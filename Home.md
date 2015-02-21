@@ -1,6 +1,6 @@
 **Welcome to the wiki of the project in CS 389 Spring 2015!!!**
 
-## Topics
+## 2015 topics
 
 * Learning apps for small children (< 10 years old)
 * Internet of Things for Pace University
@@ -14,24 +14,28 @@
   * Video of [Recycletron](http://youtu.be/j7mAvdM-ph0)
 * [2011](http://atlantis.seidenberg.pace.edu/wiki/gsd2011)
 
+### 2015 Calendar
+
+TBD
+
 ### 2015 projects
 
 TBD
 
 ## Documents & templates
 
-[Roles and process](http://mobilesenegal.org/gsd2014/teamscrumagile.docx)
+[Roles and process](http://mobilesenegal.org/gsd2014/teamscrumagile1.docx)
 
-[Idea proposal ](http://mobilesenegal.org/gsd2014/gsd2014ideaproposal.doc)
+[Idea proposal ](http://mobilesenegal.org/gsd2014/cs3892015ideaproposal.doc)
 
-[Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate.docx)
+[Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate1.docx)
 
-[Scrum template](http://mobilesenegal.org/gsd2014/ScrumTemplate.docx)
+[Scrum template](http://mobilesenegal.org/gsd2014/ScrumTemplate1.docx)
 
-[Demo & retrospective template](http://mobilesenegal.org/gsd2014/Demo%20and%20Retrospective%20Template.docx)
+[Demo & retrospective template](http://mobilesenegal.org/gsd2014/Demo%20and%20Retrospective%20Template1.docx)
 
-[GitHub organization](http://mobilesenegal.org/gsd2014/GitHubOrganization.docx)
+[GitHub organization](http://mobilesenegal.org/gsd2014/GitHubOrganization1.docx)
 
-[Presentation outline](http://mobilesenegal.org/gsd2014/PresentationOutline.docx)
+[Presentation outline](http://mobilesenegal.org/gsd2014/PresentationOutline1.docx)
 
 [Reflection on the software process] (http://mobilesenegal.org/gsd2014/SoftwareProcessReflection.docx)
