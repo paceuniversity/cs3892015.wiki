@@ -27,7 +27,7 @@ TBD
   * [XP Game](http://www.agilebelgium.be/xpgame/)
   * [Scrum Primer](http://www.scrumprimer.org/)
 
-http://mobilesenegal@mobilesenegal.org/gsd2014/xpgame.jpg
+![XP game pic](http://mobilesenegal.org/gsd2014/xpgame.jpg)
 
 ## Templates
 
