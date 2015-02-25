@@ -1,5 +1,7 @@
 # **Welcome to the wiki of the project for CS 389 Spring 2015!!!**
 
+![banner 2015](http://mobilesenegal.org/gsd2014/banner2015.jpg)
+
 ## 2015 topics
 
 * Learning apps for small children (< 10 years old)
@@ -19,7 +21,7 @@ TBD
 
 ## 2015 projects
 
-(Was posted in BlackBoard)
+(Based on the team member you posted in BlackBoard)
 
 * [Team1](https://github.com/paceuniversity/cs3892015team1/wiki)
 * [Team2](https://github.com/paceuniversity/cs3892015team2/wiki)
