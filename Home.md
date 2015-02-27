@@ -9,19 +9,11 @@
 * Sport apps for Pace athletics
 * Android wear app
 
-## Projects of previous years
-
-* [2014](https://github.com/paceuniversity/gsd2014/wiki)
-* [2012](http://atlantis.seidenberg.pace.edu/wiki/gsd2012) (Video of [Recycletron](http://youtu.be/j7mAvdM-ph0))
-* [2011](http://atlantis.seidenberg.pace.edu/wiki/gsd2011)
-
 ## 2015 Calendar
 
 TBD
 
 ## 2015 projects
-
-(Based on the team member you posted in BlackBoard)
 
 * [Team1](https://github.com/paceuniversity/cs3892015team1/wiki)
 * [Team2](https://github.com/paceuniversity/cs3892015team2/wiki)
@@ -55,3 +47,9 @@ TBD
 [Presentation outline](http://mobilesenegal.org/gsd2014/PresentationOutline1.docx)
 
 [Reflection on the software process] (http://mobilesenegal.org/gsd2014/SoftwareProcessReflection.docx)
+
+## Projects of previous years
+
+* [2014](https://github.com/paceuniversity/gsd2014/wiki)
+* [2012](http://atlantis.seidenberg.pace.edu/wiki/gsd2012) (Video of [Recycletron](http://youtu.be/j7mAvdM-ph0))
+* [2011](http://atlantis.seidenberg.pace.edu/wiki/gsd2011)
