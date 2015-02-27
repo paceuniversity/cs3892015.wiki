@@ -29,7 +29,6 @@ TBD
 * [Team4](https://github.com/paceuniversity/cs3892015team4/wiki)
 * [Team5](https://github.com/paceuniversity/cs3892015team5/wiki)
 * [Team6](https://github.com/paceuniversity/cs3892015team6/wiki)
-* [Team7](https://github.com/paceuniversity/cs3892015team7/wiki)
 
 ## Documents
 
