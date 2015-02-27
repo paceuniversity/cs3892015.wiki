@@ -2,18 +2,18 @@
 
 ![banner 2015](http://mobilesenegal.org/gsd2014/banner2015.jpg)
 
-## 2015 topics
+## Topics
 
 * Learning apps for small children (< 10 years old)
 * Internet of Things for Pace University
 * Sport apps for Pace athletics
 * Android wear app
 
-## 2015 Calendar
+## Calendar
 
 TBD
 
-## 2015 projects
+## Students' Projects
 
 * [Team1](https://github.com/paceuniversity/cs3892015team1/wiki)
 * [Team2](https://github.com/paceuniversity/cs3892015team2/wiki)
