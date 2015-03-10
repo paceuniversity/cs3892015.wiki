@@ -10,7 +10,6 @@
 * Android wear app
 
 ## Calendar
-
 [Calendar](https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 
 ## Students' Projects
