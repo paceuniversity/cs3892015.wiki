@@ -37,6 +37,8 @@
 
 [Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate1.docx)
 
+[Sprint planning](http://mobilesenegal.org/gsd2014/SprintPlanning.docx)
+
 [Scrum template](http://mobilesenegal.org/gsd2014/ScrumTemplate1.docx)
 
 [Demo & retrospective template](http://mobilesenegal.org/gsd2014/Demo%20and%20Retrospective%20Template1.docx)
